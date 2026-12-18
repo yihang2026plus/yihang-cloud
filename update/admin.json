@@ -1,1 +1,6 @@
-{"version": "1.3.7", "file": "YihangAdmin_v1.3.7.apk", "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v1.3.7/YihangAdmin_v1.3.7.apk", "notes": "1.3.7：跟上主App多通道上传；媒体是下载页时点一下用浏览器打开；看图、看视频、存文件照旧。"}
+{
+  "version": "1.6.19",
+  "file": "YihangAdmin_v1.6.19.apk",
+  "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v1.6.19/YihangAdmin_v1.6.19.apk",
+  "notes": "1.6.19：常规更新，与受众端 3.21.43 配套，账号、反馈、24 小时使用记录照旧互通。"
+}
