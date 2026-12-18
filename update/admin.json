@@ -1,6 +1,6 @@
 {
-  "version": "1.6.19",
-  "file": "YihangAdmin_v1.6.19.apk",
-  "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v1.6.19/YihangAdmin_v1.6.19.apk",
-  "notes": "1.6.19：常规更新，与受众端 3.21.43 配套，账号、反馈、24 小时使用记录照旧互通。"
+  "version": "1.6.20",
+  "file": "YihangAdmin_v1.6.20.apk",
+  "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v1.6.20/YihangAdmin_v1.6.20.apk",
+  "notes": "1.6.20：客服会话输入栏修好，可直接回复；与受众端 3.21.44 配套。"
 }
